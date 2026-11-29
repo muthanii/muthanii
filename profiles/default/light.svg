@@ -357,9 +357,9 @@ Msc Student @ Nahrain University</text>
         <g>
           
           <rect x="192" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="199" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
         
           <rect x="214" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="221" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
         
           <rect x="236" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
@@ -378,21 +378,27 @@ Msc Student @ Nahrain University</text>
           <rect x="368" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="390" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="397" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="412" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="419" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
+          <text x="419" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="434" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="441" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
+          <line x1="434" y1="110" x2="454" y2="110" stroke="#ffffff" stroke-width="2" />
+          <line x1="434" y1="110" x2="434" y2="130" stroke="#ffffff" stroke-width="2" />
+          <polygon points="440,114 448,118 440,122" fill="#ff0000" />
+          <line x1="440" y1="114" x2="440" y2="127" stroke="#000000" stroke-width="1.5" />
+          <rect x="438" y="125" width="8" height="2" fill="#000000" />
         
           <rect x="456" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="478" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="485" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="500" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="507" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="522" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="529" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="544" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="551" y="126" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
@@ -400,11 +406,6 @@ Msc Student @ Nahrain University</text>
           <rect x="566" y="110" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="192" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <line x1="192" y1="132" x2="212" y2="132" stroke="#ffffff" stroke-width="2" />
-          <line x1="192" y1="132" x2="192" y2="152" stroke="#ffffff" stroke-width="2" />
-          <polygon points="198,136 206,140 198,144" fill="#ff0000" />
-          <line x1="198" y1="136" x2="198" y2="149" stroke="#000000" stroke-width="1.5" />
-          <rect x="196" y="147" width="8" height="2" fill="#000000" />
         
           <rect x="214" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
@@ -436,6 +437,11 @@ Msc Student @ Nahrain University</text>
           <rect x="434" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="456" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <line x1="456" y1="132" x2="476" y2="132" stroke="#ffffff" stroke-width="2" />
+          <line x1="456" y1="132" x2="456" y2="152" stroke="#ffffff" stroke-width="2" />
+          <polygon points="462,136 470,140 462,144" fill="#ff0000" />
+          <line x1="462" y1="136" x2="462" y2="149" stroke="#000000" stroke-width="1.5" />
+          <rect x="460" y="147" width="8" height="2" fill="#000000" />
         
           <rect x="478" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <line x1="478" y1="132" x2="498" y2="132" stroke="#ffffff" stroke-width="2" />
@@ -445,23 +451,16 @@ Msc Student @ Nahrain University</text>
           <rect x="482" y="147" width="8" height="2" fill="#000000" />
         
           <rect x="500" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <line x1="500" y1="132" x2="520" y2="132" stroke="#ffffff" stroke-width="2" />
-          <line x1="500" y1="132" x2="500" y2="152" stroke="#ffffff" stroke-width="2" />
-          <polygon points="506,136 514,140 506,144" fill="#ff0000" />
-          <line x1="506" y1="136" x2="506" y2="149" stroke="#000000" stroke-width="1.5" />
-          <rect x="504" y="147" width="8" height="2" fill="#000000" />
         
           <rect x="522" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="529" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="544" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="551" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
+          <text x="551" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="566" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="573" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="192" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="199" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="214" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
@@ -480,41 +479,42 @@ Msc Student @ Nahrain University</text>
           <rect x="346" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="368" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="375" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="390" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="397" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
+          <line x1="390" y1="154" x2="410" y2="154" stroke="#ffffff" stroke-width="2" />
+          <line x1="390" y1="154" x2="390" y2="174" stroke="#ffffff" stroke-width="2" />
+          <polygon points="396,158 404,162 396,166" fill="#ff0000" />
+          <line x1="396" y1="158" x2="396" y2="171" stroke="#000000" stroke-width="1.5" />
+          <rect x="394" y="169" width="8" height="2" fill="#000000" />
         
           <rect x="412" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <line x1="412" y1="154" x2="432" y2="154" stroke="#ffffff" stroke-width="2" />
+          <line x1="412" y1="154" x2="412" y2="174" stroke="#ffffff" stroke-width="2" />
+          <polygon points="418,158 426,162 418,166" fill="#ff0000" />
+          <line x1="418" y1="158" x2="418" y2="171" stroke="#000000" stroke-width="1.5" />
+          <rect x="416" y="169" width="8" height="2" fill="#000000" />
         
           <rect x="434" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <line x1="434" y1="154" x2="454" y2="154" stroke="#ffffff" stroke-width="2" />
-          <line x1="434" y1="154" x2="434" y2="174" stroke="#ffffff" stroke-width="2" />
-          <polygon points="440,158 448,162 440,166" fill="#ff0000" />
-          <line x1="440" y1="158" x2="440" y2="171" stroke="#000000" stroke-width="1.5" />
-          <rect x="438" y="169" width="8" height="2" fill="#000000" />
+          <text x="441" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
         
           <rect x="456" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="463" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
         
           <rect x="478" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="485" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
         
           <rect x="500" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="507" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
+          <text x="507" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="522" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="529" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="544" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="551" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="566" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="573" y="170" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="192" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <line x1="192" y1="176" x2="212" y2="176" stroke="#ffffff" stroke-width="2" />
-          <line x1="192" y1="176" x2="192" y2="196" stroke="#ffffff" stroke-width="2" />
-          <polygon points="198,180 206,184 198,188" fill="#ff0000" />
-          <line x1="198" y1="180" x2="198" y2="193" stroke="#000000" stroke-width="1.5" />
-          <rect x="196" y="191" width="8" height="2" fill="#000000" />
         
           <rect x="214" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="221" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
@@ -542,41 +542,40 @@ Msc Student @ Nahrain University</text>
           <rect x="390" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="412" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="419" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="434" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="441" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
+          <text x="441" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="456" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="463" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="478" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="485" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
+          <text x="485" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="500" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="507" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
+          <line x1="500" y1="176" x2="520" y2="176" stroke="#ffffff" stroke-width="2" />
+          <line x1="500" y1="176" x2="500" y2="196" stroke="#ffffff" stroke-width="2" />
+          <polygon points="506,180 514,184 506,188" fill="#ff0000" />
+          <line x1="506" y1="180" x2="506" y2="193" stroke="#000000" stroke-width="1.5" />
+          <rect x="504" y="191" width="8" height="2" fill="#000000" />
         
           <rect x="522" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <line x1="522" y1="176" x2="542" y2="176" stroke="#ffffff" stroke-width="2" />
-          <line x1="522" y1="176" x2="522" y2="196" stroke="#ffffff" stroke-width="2" />
-          <polygon points="528,180 536,184 528,188" fill="#ff0000" />
-          <line x1="528" y1="180" x2="528" y2="193" stroke="#000000" stroke-width="1.5" />
-          <rect x="526" y="191" width="8" height="2" fill="#000000" />
         
           <rect x="544" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="551" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="566" y="176" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="573" y="192" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="192" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="199" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
+          <text x="199" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
         
           <rect x="214" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="221" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#ff0000">3</text>
+          <text x="221" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="236" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="243" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="258" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="265" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="280" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
@@ -598,20 +597,20 @@ Msc Student @ Nahrain University</text>
           <rect x="412" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="434" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="441" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="456" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="463" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="478" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="485" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="500" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="507" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="522" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="529" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
+          <text x="529" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="544" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="551" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="566" y="198" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <text x="573" y="214" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
@@ -643,18 +642,19 @@ Msc Student @ Nahrain University</text>
           <rect x="390" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
           <rect x="412" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <line x1="412" y1="220" x2="432" y2="220" stroke="#ffffff" stroke-width="2" />
+          <line x1="412" y1="220" x2="412" y2="240" stroke="#ffffff" stroke-width="2" />
+          <polygon points="418,224 426,228 418,232" fill="#ff0000" />
+          <line x1="418" y1="224" x2="418" y2="237" stroke="#000000" stroke-width="1.5" />
+          <rect x="416" y="235" width="8" height="2" fill="#000000" />
         
           <rect x="434" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <line x1="434" y1="220" x2="454" y2="220" stroke="#ffffff" stroke-width="2" />
-          <line x1="434" y1="220" x2="434" y2="240" stroke="#ffffff" stroke-width="2" />
-          <polygon points="440,224 448,228 440,232" fill="#ff0000" />
-          <line x1="440" y1="224" x2="440" y2="237" stroke="#000000" stroke-width="1.5" />
-          <rect x="438" y="235" width="8" height="2" fill="#000000" />
+          <text x="441" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#0000ff">1</text>
         
           <rect x="456" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="463" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="478" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="485" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="500" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
